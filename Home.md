@@ -1,1 +1,1 @@
-Welcome to the phpdish wiki!
+PHPDish 知识库。
